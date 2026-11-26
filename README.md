@@ -1,25 +1,25 @@
-# Lead Intelligence — Brandwit Studio Edition
+# Lead Intelligence: Claude Skill
 
-A Claude skill for finding, qualifying, scoring and reaching the right clients, tailored to how Brandwit Studio prospects and writes cold emails.
+A free Claude skill for finding, qualifying, scoring and reaching the right clients, for freelancers, designers, agencies and service businesses.
 
 **Core idea:** Don't just find more leads. Find better opportunities.
 
 ## What it does
 
 - Builds evidence-backed lead lists for any country, industry or offer
-- Requires a budget signal before any lead makes the list
-- Finds the right decision-maker (a named person, never info@)
-- Scores every lead on the same rubric
-- Drafts plain-text cold emails using the 6-beat method, with no links or attachments in the first email
-- Plans same-thread follow-ups on day 3, 7, 14 and 21
-- Keeps a tracker-ready table with a current Next Action for every lead
+- Only lists leads that show a real budget signal
+- Finds the right decision-maker using public business information
+- Scores every lead on the same 100-point rubric
+- Drafts short, personal, respectful cold emails and follow-ups (it never sends anything without your approval)
+- Gives you a spreadsheet-ready table with a Next Action for every lead
 
-## Install in Claude
+## How to install in Claude
 
-1. Download `SKILL.md` from this repo, or download the whole repo as a ZIP.
-2. In Claude, open **Customize → Skills** and upload it.
-3. Ask something like: "Use Lead Intelligence to find 20 consumer brands in Dublin running Meta ads that could use better ad creatives."
+1. Click the green **Code** button above, then **Download ZIP**.
+2. In Claude, go to **Customize → Skills** and upload the ZIP (or just the `SKILL.md` file).
+3. Turn the skill on.
+4. Try: *"Use Lead Intelligence to find 20 restaurants in Lagos that are running ads but have weak branding."*
 
 ## Credits
 
-Built on the open-source Lead Intelligence skill (MIT licence). Tailored by Jovanni Clark, Brandwit Studio — [behance.net/jovanniclark](https://behance.net/jovanniclark).
+Shared by Brandwit Studio. Based on the open-source Lead Intelligence skill (MIT licence).
